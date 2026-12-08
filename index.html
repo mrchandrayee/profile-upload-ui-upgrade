@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f5f7">
+  <title>Profile Upload UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="page-heading">
+    <h1>PROFILE UPLOAD<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo-section">
+    <h2>Basic Upload UI</h2>
+    <article class="basic-card upload-card" data-uploader="basic">
+      <h3>Upload Profile Photo</h3>
+      <div class="basic-avatar avatar-frame">
+        <img class="avatar-preview" src="assets/avatar-placeholder.svg" alt="Profile photo preview">
+      </div>
+      <input class="file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+      <div class="basic-actions">
+        <button class="button primary basic-select" type="button">Upload</button>
+        <button class="button secondary basic-cancel" type="button">Cancel</button>
+      </div>
+      <p class="basic-feedback feedback" role="status" aria-live="polite"></p>
+    </article>
+  </section>
+
+  <div class="inspiration">Follow For More UI Inspiration 🚀</div>
+
+  <section class="demo-section premium-section">
+    <h2>Premium Upload UI</h2>
+    <article class="premium-card upload-card" data-uploader="premium">
+      <header class="premium-heading">
+        <h3>Upload Profile Photo</h3>
+        <p>Choose a photo that represents you.</p>
+      </header>
+
+      <div class="progress-ring" style="--progress: 0%">
+        <svg class="progress-svg" viewBox="0 0 160 160" aria-hidden="true">
+          <circle class="ring-track" cx="80" cy="80" r="73"></circle>
+          <circle class="ring-value" cx="80" cy="80" r="73"></circle>
+        </svg>
+        <div class="image-box">
+          <img class="avatar-preview" src="assets/avatar-placeholder.svg" alt="Profile photo preview">
+        </div>
+        <span class="progress-badge" hidden><span class="progress-text">100%</span></span>
+      </div>
+
+      <input class="file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+      <div class="file-details">
+        <span class="file-symbol" aria-hidden="true">▧</span>
+        <span class="file-copy"><strong class="file-name">No File Chosen</strong><small class="file-meta">0 MB Upload</small></span>
+      </div>
+      <div class="premium-actions">
+        <button class="button primary premium-select" type="button">Select Image</button>
+        <button class="button secondary premium-cancel" type="button">Cancel</button>
+      </div>
+      <p class="file-hint">JPG, PNG, WEBP up to 5MB</p>
+      <p class="premium-feedback feedback" role="status" aria-live="polite"></p>
+    </article>
+  </section>
+
+  <section class="code-preview" aria-label="Code excerpts visible in the video">
+    <article class="code-window">
+      <div class="code-title"><i></i><i></i><i></i></div>
+      <pre><code>&lt;div class="progress-ring"&gt;
+  &lt;svg class="progress-svg"&gt;&lt;/svg&gt;
+  &lt;div class="image-box"&gt;
+    &lt;img id="preview"
+      src="profile.png" alt="Profile"&gt;
+  &lt;/div&gt;
+  &lt;div class="progress-badge"&gt;
+    &lt;span id="progressText"&gt;0%&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </article>
+    <article class="code-window">
+      <div class="code-title"><i></i><i></i><i></i></div>
+      <pre><code>.upload-card {
+  max-width: 380px;
+  padding: 30px 20px;
+  background: #fff;
+  border-radius: 34px;
+  border: 1px solid #ececec;
+  box-shadow: ...;
+}
+
+.progress-ring {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}</code></pre>
+    </article>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
